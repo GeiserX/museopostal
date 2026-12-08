@@ -16,8 +16,9 @@ El sitio sigue en WordPress (el director publica sus entradas y páginas desde e
 
 Si buscas dónde alojar el sitio de WordPress con este tema y este plugin, estas herramientas encajan con museopostal:
 
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — un VPS Linux para alojar WordPress con el tema y el plugin; **hasta un 20 % de descuento** en tu primer plan de 12 meses o más (código `ZETQINFOOMAB`).
-- **[Railway](https://railway.com?referralCode=QfZlHJ)** — WordPress como servicio gestionado, sin servidor que mantener; **20 $ de crédito** al pasar a un plan de pago.
+- **[Cloudways](https://www.cloudways.com/en/?id=2241032)** — alojamiento gestionado para WordPress en DigitalOcean, Vultr, AWS o Google Cloud, sin administrar servidores tú mismo.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — un VPS Linux para alojar WordPress con el tema y el plugin; **hasta un 20 % de descuento** para nuevos clientes en su primer plan de 12 meses o más (código `ZETQINFOOMAB`).
+- **[Railway](https://railway.com?referralCode=QfZlHJ)** — WordPress como servicio gestionado, sin servidor que mantener; **20 $ de crédito** para nuevos usuarios que se registren desde el enlace y pasen a un plan de pago.
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — otro proyecto del mismo autor: un panel autoalojado que pone a trabajar el hardware que tienes parado en casa.
 - Más herramientas y descuentos de los proyectos de GeiserX: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
