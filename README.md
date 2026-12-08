@@ -12,17 +12,15 @@ El sitio sigue en WordPress (el director publica sus entradas y páginas desde e
 - `docs/investigacion/`: estudio de filatelia, referentes de museos, auditoría del sitio actual, brief del rediseño y su crítica.
 - `theme/` y `plugin/`: el tema y el plugin nuevos para WordPress. El tema trae tres variaciones de estilo (Álbum, Estafeta y Sala blanca) y tres propuestas de logo hasta que Felipe elija una dirección.
 
-## Apoya este proyecto
+## Herramientas y descuentos útiles
 
-**Publicidad.** Los enlaces de alojamiento de abajo son enlaces de afiliado: si te registras con ellos, el autor recibe una comisión sin coste extra para ti.
+Si buscas dónde alojar el sitio de WordPress con este tema y este plugin, estas herramientas encajan con museopostal:
 
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20 % de descuento en tu primer plan.
-- [Railway](https://railway.com?referralCode=QfZlHJ): 20 $ de crédito inicial.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — un VPS Linux para alojar WordPress con el tema y el plugin; **hasta un 20 % de descuento** en tu primer plan de 12 meses o más (código `ZETQINFOOMAB`).
+- **[Railway](https://railway.com?referralCode=QfZlHJ)** — WordPress como servicio gestionado, sin servidor que mantener; **20 $ de crédito** al pasar a un plan de pago.
+- **[CashPilot](https://github.com/GeiserX/CashPilot)** — otro proyecto del mismo autor: un panel autoalojado que pone a trabajar el hardware que tienes parado en casa.
+- Más herramientas y descuentos de los proyectos de GeiserX: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
-Todas las ofertas de afiliado y las formas de apoyar a GeiserX están en [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
-
-[CashPilot](https://github.com/GeiserX/CashPilot) es un panel autoalojado que ejecuta aplicaciones de ingresos pasivos en el hardware que ya tienes. Lo que gana depende de tu país, tu proveedor de internet y tu hardware. Sus enlaces de registro son enlaces de referido que también apoyan estos proyectos.
-
-Una estrella en GitHub ayuda a que otras personas encuentren el proyecto. También puedes apoyar el trabajo en [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) o [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+<sub>Algunos enlaces anteriores pueden ser enlaces de afiliado: si los usas, el autor puede recibir una pequeña comisión sin coste extra para ti, lo que ayuda a mantener este proyecto. Apoyo directo: [GitHub Sponsors](https://github.com/sponsors/geiserx) · [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).</sub>
 
 Licencia: [GPL-3.0-or-later](LICENSE), compatible con la GPLv2+ de WordPress.
