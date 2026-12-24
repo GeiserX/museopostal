@@ -54,7 +54,7 @@ jobs:
             printf '%s' "$enlaces"
             echo 'FIN_DE_LOS_ENLACES'
           } >> "$GITHUB_OUTPUT"
-      - uses: WordPress/action-wp-playground-pr-preview@v4
+      - uses: WordPress/action-wp-playground-pr-preview@1b15093d61b5e98cdfeb31466f34ade495762cd7 # v4.0.0
         with:
           mode: comment
           blueprint: ${{ steps.blueprint.outputs.json }}
